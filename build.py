@@ -60,7 +60,7 @@ T = {
         "dir": "ltr",
         "title": "Mizan · Invoicing, installments and collections in English and Arabic",
         "desc": "Mizan tracks invoices, installments and collections for businesses that get paid over time. English and Arabic, light and dark, many currencies, roles and an activity log. Built with Laravel.",
-        "nav": ["Features", "Screenshots", "Source code", "Support"],
+        "nav": ["Features", "Screenshots", "Source code"],
         "other_lang": "العربية",
         "name": "Mizan",
         "other_name": "ميزان",
@@ -123,9 +123,6 @@ T = {
         "source_btn": "Get it on Ko-fi",
         "source_subject": "Mizan source code",
         "source_or": "Questions first? Email me at",
-        "support_h": "Support my work",
-        "support_p": "I build Mizan and my other apps in my spare time. If Mizan helps you, you can buy me a coffee on <span class=\"nowrap\">Ko-fi</span>.",
-        "support_btn": "Buy me a coffee",
         "faq_h": "Questions",
         "faq": [
             ("Who is Mizan for?", "Businesses that sell packages or services and are paid in full or in installments: training centers, academies, language schools, coaching businesses and agencies, often with several companies and currencies."),
@@ -143,7 +140,7 @@ T = {
         "dir": "rtl",
         "title": "ميزان · الفواتير والأقساط والتحصيلات بالعربية والإنجليزية",
         "desc": "ميزان يتابع الفواتير والأقساط والتحصيلات للأعمال التي تُحصّل مستحقاتها على دفعات. بالعربية والإنجليزية، بمظهر فاتح وداكن، بعملات متعددة وأدوار وسجل نشاط. مبني على Laravel.",
-        "nav": ["المزايا", "لقطات الشاشة", "الشيفرة المصدرية", "ادعمني"],
+        "nav": ["المزايا", "لقطات الشاشة", "الشيفرة المصدرية"],
         "other_lang": "English",
         "name": "ميزان",
         "other_name": "Mizan",
@@ -206,9 +203,6 @@ T = {
         "source_btn": "احصل عليها عبر Ko-fi",
         "source_subject": "الشيفرة المصدرية لميزان",
         "source_or": "عندك سؤال أولًا؟ راسلني على",
-        "support_h": "ادعمني",
-        "support_p": "أبني «ميزان» وتطبيقاتي الأخرى في وقت فراغي. إن أفادك «ميزان»، يمكنك أن تدعمني بفنجان قهوة على <span class=\"nowrap\">Ko-fi</span>.",
-        "support_btn": "ادعمني بفنجان قهوة",
         "faq_h": "أسئلة شائعة",
         "faq": [
             ("لمن صُمّم «ميزان»؟", "للأعمال التي تبيع باقات أو خدمات وتُحصّل ثمنها كاملًا أو على أقساط: مراكز التدريب والأكاديميات ومدارس اللغات وأعمال التدريب الشخصي والوكالات، وغالبًا عبر عدة شركات وعملات."),
@@ -255,7 +249,7 @@ def page(lang):
     prefix = "../" if lang == "ar" else ""
     other = "../" if lang == "ar" else "ar/"
     mailto = f"mailto:{CONTACT}?subject={quote(t['source_subject'])}"
-    ids = ["features", "screenshots", "source", "support"]
+    ids = ["features", "screenshots", "source"]
     links = "".join(f'<a href="#{i}">{n}</a>' for i, n in zip(ids, t["nav"]))
     trust = "".join(f"<li>{icon('check')}{x}</li>" for x in t["trust"])
     features = "".join(
@@ -402,19 +396,6 @@ def page(lang):
       </div>
     </section>
 
-    <section class="block" id="support" style="padding-top: 0">
-      <div class="container">
-        <div class="support">
-          <span class="cup" aria-hidden="true">{icon('coffee')}</span>
-          <div>
-            <h2>{t['support_h']}</h2>
-            <p>{t['support_p']}</p>
-          </div>
-          <a class="btn btn-kofi" href="{KOFI}" target="_blank" rel="noopener">{icon('coffee')}{t['support_btn']}</a>
-        </div>
-      </div>
-    </section>
-
     <section class="block" style="padding-top: 0">
       <div class="container">
         <div class="section-head"><h2>{t['faq_h']}</h2></div>
@@ -520,7 +501,7 @@ def page(lang):
         }}),
         {{ rootMargin: '0px 0px -8% 0px' }},
       );
-      document.querySelectorAll('.section-head, .feature, .showcase, .gallery figure, .band, .source-card, .support, .faq details').forEach((el) => {{
+      document.querySelectorAll('.section-head, .feature, .showcase, .gallery figure, .band, .source-card, .faq details').forEach((el) => {{
         el.style.setProperty('--d', ([...el.parentElement.children].indexOf(el) % 3) * 0.08 + 's');
         el.classList.add('reveal');
         io.observe(el);
