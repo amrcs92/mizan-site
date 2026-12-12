@@ -9,7 +9,8 @@ import os
 from urllib.parse import quote
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-SITE = "https://amrcs92.github.io/mizan-site/"
+# The live address. Canonical links and og tags point here.
+SITE = "https://amrashraf.dev/mizan-site/"
 CONTACT = "amrcs1992@gmail.com"
 KOFI = "https://ko-fi.com/amrashraf92"
 # Where the "Get it on Ko-fi" button in the Source code section goes.
@@ -292,11 +293,14 @@ def page(lang):
   <meta name="theme-color" content="#0F766E">
   <meta property="og:title" content="{t['title']}">
   <meta property="og:description" content="{t['desc']}">
+  <meta property="og:url" content="{SITE}{'ar/' if lang == 'ar' else ''}">
   <meta property="og:image" content="{SITE}assets/og.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="{prefix}assets/icon.svg" type="image/svg+xml">
+  <link rel="canonical" href="{SITE}{'ar/' if lang == 'ar' else ''}">
   <link rel="alternate" hreflang="en" href="{SITE}">
   <link rel="alternate" hreflang="ar" href="{SITE}ar/">
+  <link rel="alternate" hreflang="x-default" href="{SITE}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
