@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mizan · Invoicing, installments and collections in English and Arabic</title>
+  <meta name="description" content="Mizan tracks invoices, installments and collections for businesses that get paid over time. English and Arabic, light and dark, many currencies, roles and an activity log. Built with Laravel.">
+  <meta name="theme-color" content="#0F766E">
+  <meta property="og:title" content="Mizan · Invoicing, installments and collections in English and Arabic">
+  <meta property="og:description" content="Mizan tracks invoices, installments and collections for businesses that get paid over time. English and Arabic, light and dark, many currencies, roles and an activity log. Built with Laravel.">
+  <meta property="og:image" content="https://amrcs92.github.io/mizan-site/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="alternate" hreflang="en" href="https://amrcs92.github.io/mizan-site/">
+  <link rel="alternate" hreflang="ar" href="https://amrcs92.github.io/mizan-site/ar/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="prefetch" href="assets/shots/en-light-invoices.webp"><link rel="prefetch" href="assets/shots/en-light-invoice-detail.webp"><link rel="prefetch" href="assets/shots/en-light-record-collection.webp">
+  <script>try { const t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) {}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <a class="brand" href="./"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13.75" fill="none" stroke="var(--primary)" stroke-width="2.5"/><rect x="7" y="10" width="18" height="2.4" rx="1.2" fill="var(--primary)"/><path d="M16 11.5 L21 23 H11 Z" fill="var(--primary)"/><path d="M6 15h6a3 3 0 0 1-6 0z" fill="var(--brass)"/><path d="M20 15h6a3 3 0 0 1-6 0z" fill="var(--brass)"/><rect x="8.4" y="11.5" width="1.2" height="3.5" fill="var(--primary)"/><rect x="22.4" y="11.5" width="1.2" height="3.5" fill="var(--primary)"/></svg><span>Mizan</span></a>
+      <nav class="links" aria-label="Sections"><a href="#features">Features</a><a href="#screenshots">Screenshots</a><a href="#source">Source code</a><a href="#support">Support</a></nav>
+      <a class="lang-switch" href="ar/" hreflang="ar" lang="ar">العربية</a>
+      <button type="button" class="theme-toggle" aria-label="Switch light or dark" title="Switch light or dark"><span class="sun"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6 6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></svg></span><span class="moon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg></span></button>
+      <a class="btn btn-primary btn-sm" href="#source"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg>Get the source code</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-text">
+          <span class="eyebrow"><span class="dot"></span>Invoicing · Installments · Collections</span>
+          <h1>Know what's paid, and what's still owed.</h1>
+          <p class="lead">Mizan (<bdi>ميزان</bdi>, “balance”) tracks invoices, installments and collections for businesses that get paid over time: training centers, academies, schools and agencies. In English and Arabic, across several companies and currencies.</p>
+          <div class="cta">
+            <a class="btn btn-primary" href="#source"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg>Get the source code</a>
+            <a class="btn btn-ghost" href="#screenshots">See screenshots</a>
+          </div>
+          <p class="meta">Laravel 12 · Runs on your own server · SQLite, MySQL or PostgreSQL</p>
+        </div>
+        <div class="hero-shot">
+          <div class="browser"><div class="browser-bar" aria-hidden="true"><span></span><span></span><span></span><div class="url" dir="ltr">mizan.example.com</div></div><img class="themed " src="assets/shots/en-light-dashboard.webp" data-light="assets/shots/en-light-dashboard.webp" data-dark="assets/shots/en-dark-dashboard.webp" alt="Mizan screen: Dashboard" width="1440" height="900"></div>
+          <div class="phone hero-phone" aria-hidden="true"><img class="themed " src="assets/shots/en-light-phone-invoice-detail.webp" data-light="assets/shots/en-light-phone-invoice-detail.webp" data-dark="assets/shots/en-dark-phone-invoice-detail.webp" alt="" width="780" height="1688"></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="trust"><div class="container"><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>English and Arabic</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Light and dark</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Many currencies</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Roles and permissions</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Activity log</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Two-factor sign-in</li></ul></div></div>
+
+    <section class="block" id="features">
+      <div class="container">
+        <div class="section-head"><h2>Everything between the sale and the last payment</h2><p>Mizan follows every invoice from the day it is made until the last installment is collected, and shows you what's late before it becomes a problem.</p></div>
+        <div class="features"><div class="feature"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path d="M8 14h2M12 14h2M16 14h0M8 17.5h2M12 17.5h2"/></svg></div><h3>Installments built in</h3><p>Sell in full or in up to six installments. Split evenly, or set each amount yourself with a live check that the parts add up. Each installment shows whether it's paid, due soon or overdue.</p></div><div class="feature"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5H18v3"/><rect x="4" y="8" width="16" height="11" rx="2.5"/><path d="M16 13.5h.01"/></svg></div><h3>Collections that match the money</h3><p>Record a payment against a whole invoice or one installment, with bank and reference. Overpayments flow into the next installment, and an optional email receipt goes to the student.</p></div><div class="feature"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="9" cy="7" rx="5" ry="2.5"/><path d="M4 7v4c0 1.4 2.2 2.5 5 2.5s5-1.1 5-2.5V7"/><path d="M10 15.4c.9 1.3 3 2.1 5 2.1 2.8 0 5-1.1 5-2.5v-4c0-1.4-2.2-2.5-5-2.5-.4 0-.7 0-1 .1"/><path d="M20 15v4c0 1.4-2.2 2.5-5 2.5s-5-1.1-5-2.5v-1.5"/></svg></div><h3>Many currencies, never mixed</h3><p>Every invoice keeps its own currency. Totals are shown per currency, or converted with the stored rate and labelled as converted. Rates are fetched daily or entered by hand, with full history.</p></div><div class="feature"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16"/><rect x="5.5" y="12" width="3" height="5" rx="1"/><rect x="10.5" y="8" width="3" height="9" rx="1"/><rect x="15.5" y="5" width="3" height="12" rx="1"/></svg></div><h3>Dashboard and reports</h3><p>Net sales, collected, outstanding and overdue at a glance, sales against collections over 12 months, and reports for aging, sales target, collections and commission. All export to Excel.</p></div><div class="feature"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 3 8.3 7 10 4-1.7 7-5.5 7-10V6z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>Roles enforced on the server</h3><p>Owner, finance manager, accountant, sales agent and auditor, plus your own roles in a permission matrix. Sales agents see only their own invoices, collections and commission.</p></div><div class="feature"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12a8.5 8.5 0 1 0 2.5-6"/><path d="M3.5 4v4h4"/><path d="M12 8v4.5l3 2"/></svg></div><h3>An activity log you can trust</h3><p>Every create, edit and delete on business data is recorded with its before and after values. Entries can't be edited or deleted, and users are disabled, never removed.</p></div><div class="feature"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg></div><h3>English and Arabic</h3><p>Every screen in both languages, with a full right-to-left layout in Arabic. Amounts, codes, dates and phone numbers stay left to right, so they read the same everywhere.</p></div><div class="feature"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="14" height="10" rx="1.5"/><path d="M6 18h7"/><rect x="16" y="9" width="5.5" height="11" rx="1.5"/></svg></div><h3>Desktop, tablet and phone</h3><p>Light, dark and system themes with checked contrast, and layouts that adapt from a phone to a wide screen, in both languages.</p></div><div class="feature"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg></div><h3>Fast for everyday work</h3><p>Press Ctrl+K to jump to any invoice, student code, name or mobile number. Saved views, a column picker, reminders for installments due soon and an optional daily digest.</p></div></div>
+      </div>
+    </section>
+
+    <section class="block alt" id="screenshots">
+      <div class="container">
+        <div class="section-head"><h2>A closer look</h2><p>Real screens from Mizan with its demo data, in light and dark.</p></div>
+        <div class="showcase">
+          <div class="showcase-bar">
+            <div class="tabs" role="tablist"><button type="button" role="tab" aria-selected="true" data-key="dashboard" data-title="Dashboard" data-caption="Net sales, collected, outstanding and overdue, converted to the base currency with a breakdown per currency.">Dashboard</button><button type="button" role="tab" aria-selected="false" data-key="invoices" data-title="Invoices" data-caption="Payment status at a glance, saved views, filters and totals per currency.">Invoices</button><button type="button" role="tab" aria-selected="false" data-key="invoice-detail" data-title="Invoice detail" data-caption="The installment schedule and every collection received, without leaving the list.">Invoice detail</button><button type="button" role="tab" aria-selected="false" data-key="record-collection" data-title="Record a collection" data-caption="Pick the invoice and installment; the summary shows the balance after the payment.">Record a collection</button><button type="button" role="tab" aria-selected="false" data-key="report-aging" data-title="Aging report" data-caption="Outstanding balances grouped by days overdue, ready to export.">Aging report</button><button type="button" role="tab" aria-selected="false" data-key="report-target" data-title="Sales target" data-caption="Every agent against their monthly target.">Sales target</button><button type="button" role="tab" aria-selected="false" data-key="currencies" data-title="Currencies and rates" data-caption="Daily rates with history; each record keeps the rate it was made with.">Currencies and rates</button><button type="button" role="tab" aria-selected="false" data-key="users" data-title="Users" data-caption="Invite people by email, reset passwords and disable accounts.">Users</button><button type="button" role="tab" aria-selected="false" data-key="role-editor" data-title="Roles and permissions" data-caption="Per-module permissions and an “own records only” scope.">Roles and permissions</button><button type="button" role="tab" aria-selected="false" data-key="activity-log" data-title="Activity log" data-caption="Every change with its before and after values.">Activity log</button></div>
+            <div class="seg" role="group"><button type="button" data-theme="light" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6 6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></svg>Light</button><button type="button" data-theme="dark" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>Dark</button></div>
+          </div>
+          <div class="browser"><div class="browser-bar" aria-hidden="true"><span></span><span></span><span></span><div class="url" dir="ltr">mizan.example.com</div></div><img class="themed showcase-img" loading="lazy" src="assets/shots/en-light-dashboard.webp" data-light="assets/shots/en-light-dashboard.webp" data-dark="assets/shots/en-dark-dashboard.webp" alt="Mizan screen: Dashboard" width="1440" height="900"></div>
+          <p class="showcase-caption"><strong>Dashboard</strong> <span>Net sales, collected, outstanding and overdue, converted to the base currency with a breakdown per currency.</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="phone">
+      <div class="container">
+        <div class="section-head"><h2>In your pocket too</h2><p>Every screen adapts to the phone, in both languages and both themes.</p></div>
+        <div class="gallery-bar"><div class="seg" role="group"><button type="button" data-theme="light" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6 6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></svg>Light</button><button type="button" data-theme="dark" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>Dark</button></div></div>
+        <div class="gallery"><figure><div class="phone"><img class="themed " loading="lazy" src="assets/shots/en-light-phone-dashboard.webp" data-light="assets/shots/en-light-phone-dashboard.webp" data-dark="assets/shots/en-dark-phone-dashboard.webp" alt="Mizan screen: Dashboard" width="780" height="1688"></div><figcaption>Dashboard</figcaption></figure><figure><div class="phone"><img class="themed " loading="lazy" src="assets/shots/en-light-phone-invoices.webp" data-light="assets/shots/en-light-phone-invoices.webp" data-dark="assets/shots/en-dark-phone-invoices.webp" alt="Mizan screen: Invoices" width="780" height="1688"></div><figcaption>Invoices</figcaption></figure><figure><div class="phone"><img class="themed " loading="lazy" src="assets/shots/en-light-phone-invoice-detail.webp" data-light="assets/shots/en-light-phone-invoice-detail.webp" data-dark="assets/shots/en-dark-phone-invoice-detail.webp" alt="Mizan screen: Invoice detail" width="780" height="1688"></div><figcaption>Invoice detail</figcaption></figure><figure><div class="phone"><img class="themed " loading="lazy" src="assets/shots/en-light-phone-record-collection.webp" data-light="assets/shots/en-light-phone-record-collection.webp" data-dark="assets/shots/en-dark-phone-record-collection.webp" alt="Mizan screen: Record a collection" width="780" height="1688"></div><figcaption>Record a collection</figcaption></figure></div>
+      </div>
+    </section>
+
+    <section class="block" id="money" style="padding-top: 0">
+      <div class="container">
+        <div class="band">
+          <div>
+            <h2>Careful with money</h2>
+            <p>Accounting software has to be right, not just look right. These rules are built into Mizan and covered by its tests.</p>
+          </div>
+          <ul class="checks"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Amounts are stored as whole minor units with a currency code, so there is no floating-point rounding.</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Amounts in different currencies are never added together.</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Every conversion keeps the exchange rate it was made with.</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Permissions are checked on the server, not only hidden in the interface.</span></li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="source" style="padding-top: 0">
+      <div class="container">
+        <div class="source-card">
+          <div>
+            <span class="source-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg></span>
+            <h2>Want the source code?</h2>
+            <p>Mizan's source code isn't public. If you'd like to run it for your business or build on it, email me and tell me a little about what you need. I'll get back to you.</p>
+            <a class="btn btn-light" href="mailto:amrcs1992@gmail.com?subject=Mizan%20source%20code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg>Email me about the source code</a>
+            <p class="source-or">Or write to <a href="mailto:amrcs1992@gmail.com?subject=Mizan%20source%20code" dir="ltr">amrcs1992@gmail.com</a></p>
+          </div>
+          <div class="source-list">
+            <h3>What you get</h3>
+            <ul class="checks"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>The complete Laravel 12 app, with every screen shown on this page</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Demo data with an account for every role</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>A feature test suite</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>A guide for setup and for running it in production</span></li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="support" style="padding-top: 0">
+      <div class="container">
+        <div class="support">
+          <span class="cup" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M16 10h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M8 3.5c-.6.8-.6 1.7 0 2.5M12 3.5c-.6.8-.6 1.7 0 2.5"/></svg></span>
+          <div>
+            <h2>Support my work</h2>
+            <p>I build Mizan and my other apps in my spare time. If Mizan helps you, you can buy me a coffee on <span class="nowrap">Ko-fi</span>.</p>
+          </div>
+          <a class="btn btn-kofi" href="https://ko-fi.com/amrashraf92" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M16 10h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M8 3.5c-.6.8-.6 1.7 0 2.5M12 3.5c-.6.8-.6 1.7 0 2.5"/></svg>Buy me a coffee</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" style="padding-top: 0">
+      <div class="container">
+        <div class="section-head"><h2>Questions</h2></div>
+        <div class="faq"><details><summary>Who is Mizan for?</summary><p>Businesses that sell packages or services and are paid in full or in installments: training centers, academies, language schools, coaching businesses and agencies, often with several companies and currencies.</p></details><details><summary>Is there a hosted version?</summary><p>No. Mizan runs on your own server, so your financial data stays with you.</p></details><details><summary>What does it need to run?</summary><p>PHP 8.3 or newer, Composer, and Node.js to build the assets. It uses SQLite by default and also runs on MySQL and PostgreSQL, so any host that runs Laravel will do.</p></details><details><summary>Which currencies does it support?</summary><p>Any. Each invoice keeps its own currency, and you choose the base currency for converted totals. Exchange rates come from ExchangeRate-API every day, or you enter them by hand.</p></details><details><summary>How is access controlled?</summary><p>Five built-in roles and any custom roles you add, each with view, create, edit, delete and export per module, plus an “own records only” scope. Sign-in supports two-factor authentication and lets you sign out other sessions.</p></details><details><summary>How do I get it?</summary><p>Email me using the button in the Source code section above, and tell me what you'd like to use it for.</p></details></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <a class="brand" href="./"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13.75" fill="none" stroke="var(--primary)" stroke-width="2.5"/><rect x="7" y="10" width="18" height="2.4" rx="1.2" fill="var(--primary)"/><path d="M16 11.5 L21 23 H11 Z" fill="var(--primary)"/><path d="M6 15h6a3 3 0 0 1-6 0z" fill="var(--brass)"/><path d="M20 15h6a3 3 0 0 1-6 0z" fill="var(--brass)"/><rect x="8.4" y="11.5" width="1.2" height="3.5" fill="var(--primary)"/><rect x="22.4" y="11.5" width="1.2" height="3.5" fill="var(--primary)"/></svg><span>Mizan</span></a>
+      <nav>
+        <a href="mailto:amrcs1992@gmail.com">Contact: <span dir="ltr">amrcs1992@gmail.com</span></a>
+        <a href="https://ko-fi.com/amrashraf92" target="_blank" rel="noopener">Ko-fi</a>
+        <a href="https://github.com/amrcs92" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>GitHub</a>
+        <a href="ar/" lang="ar">العربية</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    // Light / dark: starts from the visitor's system setting and remembers their choice.
+    const root = document.documentElement;
+    const isDark = () => (root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches);
+    const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    // Resolves once the screenshots in view have their new image (or after 400 ms), so a
+    // view transition never captures a half-loaded picture.
+    const ready = (scope = document) => {
+      const inView = [...scope.querySelectorAll('img.themed')].filter((i) => {
+        const r = i.getBoundingClientRect();
+        return r.bottom > 0 && r.top < innerHeight;
+      });
+      return Promise.race([
+        Promise.all(inView.map((i) => i.decode().catch(() => {}))),
+        new Promise((r) => setTimeout(r, 400)),
+      ]);
+    };
+    const transition = (change, themeSwitch = false) => {
+      if (!document.startViewTransition || calm) { change(); return; }
+      if (themeSwitch) root.classList.add('vt-theme');
+      document.startViewTransition(change).finished.finally(() => root.classList.remove('vt-theme'));
+    };
+    // Screenshots: every themed image follows the page; each section's Light/Dark switch overrides its own.
+    const showShots = (theme, scope = document) => {
+      scope.querySelectorAll('.seg button').forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.theme === theme)));
+      scope.querySelectorAll('img.themed').forEach((img) => (img.src = img.dataset[theme]));
+      scope.querySelectorAll('[data-shot-theme]').forEach((el) => (el.dataset.shotTheme = theme));
+    };
+    document.querySelector('.theme-toggle').addEventListener('click', () =>
+      transition(() => {
+        const next = isDark() ? 'light' : 'dark';
+        root.dataset.theme = next;
+        try { localStorage.setItem('theme', next); } catch (e) {}
+        showShots(next);
+        return ready();
+      }, true),
+    );
+    document.querySelectorAll('.seg button').forEach((b) =>
+      b.addEventListener('click', () => {
+        if (b.getAttribute('aria-pressed') === 'true') return;
+        const section = b.closest('section');
+        transition(() => { showShots(b.dataset.theme, section); return ready(section); });
+      }),
+    );
+    if (isDark()) showShots('dark');
+
+    // Screen tabs in "A closer look".
+    const tabs = [...document.querySelectorAll('.tabs [role=tab]')];
+    const showcase = document.querySelector('.showcase-img');
+    const caption = document.querySelector('.showcase-caption');
+    const select = (tab) => {
+      const theme = document.querySelector('#screenshots .seg [aria-pressed=true]').dataset.theme;
+      const base = showcase.dataset.light.replace(/-light-[^/]+\.webp$/, '');
+      transition(() => {
+        tabs.forEach((x) => x.setAttribute('aria-selected', String(x === tab)));
+        showcase.dataset.light = `${base}-light-${tab.dataset.key}.webp`;
+        showcase.dataset.dark = `${base}-dark-${tab.dataset.key}.webp`;
+        showcase.src = showcase.dataset[theme];
+        showcase.alt = 'Mizan screen: ' + tab.dataset.title;
+        caption.querySelector('strong').textContent = tab.dataset.title;
+        caption.querySelector('span').textContent = tab.dataset.caption;
+        return showcase.decode().catch(() => {});
+      });
+    };
+    tabs.forEach((tab, i) => {
+      tab.addEventListener('click', () => select(tab));
+      tab.addEventListener('keydown', (e) => {
+        const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+        if (!step) return;
+        const next = tabs[(i + step * (root.dir === 'rtl' ? -1 : 1) + tabs.length) % tabs.length];
+        next.focus();
+        select(next);
+      });
+    });
+
+    // Gentle motion: sections rise into view. Off for reduced motion.
+    if (!calm && 'IntersectionObserver' in window) {
+      const io = new IntersectionObserver(
+        (entries) => entries.forEach((e) => {
+          if (!e.isIntersecting) return;
+          e.target.classList.add('in');
+          io.unobserve(e.target);
+        }),
+        { rootMargin: '0px 0px -8% 0px' },
+      );
+      document.querySelectorAll('.section-head, .feature, .showcase, .gallery figure, .band, .source-card, .support, .faq details').forEach((el) => {
+        el.style.setProperty('--d', ([...el.parentElement.children].indexOf(el) % 3) * 0.08 + 's');
+        el.classList.add('reveal');
+        io.observe(el);
+      });
+    }
+  </script>
+</body>
+</html>
