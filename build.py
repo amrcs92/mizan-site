@@ -13,9 +13,8 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 SITE = "https://amrashraf.dev/mizan-site/"
 CONTACT = "amrcs1992@gmail.com"
 KOFI = "https://ko-fi.com/amrashraf92"
-# Where the "Get it on Ko-fi" button in the Source code section goes.
-# Swap in a Ko-fi Shop item link (https://ko-fi.com/s/...) to sell it at a set price.
-SOURCE_URL = KOFI
+# Where the "Get it on Ko-fi" button in the Source code section goes: the Ko-fi Shop item.
+SOURCE_URL = "https://ko-fi.com/s/1f3647c63a"
 GITHUB = "https://github.com/amrcs92"
 
 ICONS = {
@@ -113,7 +112,7 @@ T = {
             "Permissions are checked on the server, not only hidden in the interface.",
         ],
         "source_h": "Want the source code?",
-        "source_p": "Mizan's source code isn't public. To get it, buy me a coffee on <span class=\"nowrap\">Ko-fi</span> and add your email in the message (you can make the message private). I'll send you the code.",
+        "source_p": "Mizan's source code isn't public. Get the full code on <span class=\"nowrap\">Ko-fi</span> from $5, or pay more if you like. The download arrives right after payment, with a setup guide inside, and you get every future update.",
         "source_list_h": "What you get",
         "source_list": [
             "The complete Laravel 12 app, with every screen shown on this page",
@@ -131,7 +130,7 @@ T = {
             ("What does it need to run?", "PHP 8.3 or newer, Composer, and Node.js to build the assets. It uses SQLite by default and also runs on MySQL and PostgreSQL, so any host that runs Laravel will do."),
             ("Which currencies does it support?", "Any. Each invoice keeps its own currency, and you choose the base currency for converted totals. Exchange rates come from ExchangeRate-API every day, or you enter them by hand."),
             ("How is access controlled?", "Five built-in roles and any custom roles you add, each with view, create, edit, delete and export per module, plus an “own records only” scope. Sign-in supports two-factor authentication and lets you sign out other sessions."),
-            ("How do I get it?", "Buy me a coffee on Ko-fi using the button in the Source code section above, and add your email in the message. I'll send you the code. If you have questions first, email me."),
+            ("How do I get it?", "Buy it on Ko-fi from $5, using the button in the Source code section above. The download arrives right after payment, with a setup guide inside. If you have questions first, email me."),
         ],
         "contact": "Contact",
         "theme": "Switch light or dark",
@@ -193,7 +192,7 @@ T = {
             "الصلاحيات تُفحص على الخادم، ولا يكتفى بإخفائها من الواجهة.",
         ],
         "source_h": "تريد الشيفرة المصدرية؟",
-        "source_p": "الشيفرة المصدرية لـ«ميزان» غير منشورة للعامة. للحصول عليها، ادعمني بفنجان قهوة على <span class=\"nowrap\">Ko-fi</span> واكتب بريدك الإلكتروني في الرسالة (يمكنك جعلها خاصة)، وسأرسل لك الشيفرة.",
+        "source_p": "الشيفرة المصدرية لـ«ميزان» غير منشورة للعامة. احصل عليها كاملة عبر <span class=\"nowrap\">Ko-fi</span> بدءًا من 5 دولارات، ويمكنك أن تدفع أكثر إن أحببت. يصلك رابط التحميل فور الدفع ومعه دليل للتثبيت، وتصلك كل التحديثات القادمة.",
         "source_list_h": "ما الذي تحصل عليه",
         "source_list": [
             "تطبيق Laravel 12 كاملًا، بكل الشاشات المعروضة في هذه الصفحة",
@@ -211,7 +210,7 @@ T = {
             ("ما الذي يحتاجه للتشغيل؟", "PHP 8.3 أو أحدث وComposer، وNode.js لبناء الملفات. يستخدم SQLite افتراضيًا ويعمل أيضًا على MySQL وPostgreSQL، فيكفيه أي خادم يشغّل Laravel."),
             ("ما العملات التي يدعمها؟", "أي عملة. تحتفظ كل فاتورة بعملتها، وتختار أنت العملة الأساسية للإجماليات المحوّلة. وتُجلب أسعار الصرف من ExchangeRate-API يوميًا، أو تُدخلها يدويًا."),
             ("كيف يُضبط الوصول؟", "خمسة أدوار جاهزة وأي أدوار تضيفها، لكلٍّ منها العرض والإنشاء والتعديل والحذف والتصدير لكل وحدة، مع نطاق «سجلاته فقط». ويدعم تسجيل الدخول التحقق بخطوتين وإنهاء الجلسات الأخرى."),
-            ("كيف أحصل عليه؟", "ادعمني بفنجان قهوة على Ko-fi من زر قسم «الشيفرة المصدرية» أعلاه، واكتب بريدك الإلكتروني في الرسالة، وسأرسل لك الشيفرة. وإن كان لديك سؤال أولًا، راسلني."),
+            ("كيف أحصل عليه؟", "اشترها عبر Ko-fi بدءًا من 5 دولارات من زر قسم «الشيفرة المصدرية» أعلاه. يصلك رابط التحميل فور الدفع، ومعه دليل للتثبيت. وإن كان لديك سؤال أولًا، راسلني."),
         ],
         "contact": "للتواصل",
         "theme": "التبديل بين الفاتح والداكن",
